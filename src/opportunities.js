@@ -1,0 +1,18 @@
+export const opportunities = [
+  { id: 1, product: 'Global Teaching', title: 'Italian Teaching', organisation: 'Progress Professional Center', duration: 'Short', created: '18/09/2026', openings: 1, salary: '$600' },
+  { id: 2, product: 'Global Teaching', title: 'English Teacher', organisation: 'Progress Professional Center', duration: 'Short', created: '18/09/2026', openings: 2, salary: '$600' },
+  { id: 3, product: 'Global Teaching', title: 'German Teaching', organisation: 'Progress Professional Center', duration: 'Short', created: '18/09/2026', openings: 2, salary: '$600' },
+  { id: 4, product: 'Global Teaching', title: 'English Teacher', organisation: '365 University', duration: 'Short', created: '14/04/2026', openings: 5, salary: '$750' },
+  { id: 5, product: 'Global Talent', title: 'Social Media Manager', organisation: 'Brandicom Agency', duration: 'Short', created: '27/10/2026', openings: 1, salary: '$600' },
+  { id: 6, product: 'Global Talent', title: 'Interior Architect', organisation: 'Zitouni Interior', duration: 'Short', created: '07/10/2026', openings: 1, salary: '$600' },
+  { id: 7, product: 'Global Talent', title: 'Marketing', organisation: 'Sast Education', duration: 'Short', created: '24/09/2026', openings: 3, salary: '$700' },
+  { id: 8, product: 'Global Talent', title: 'Social Media Manager', organisation: 'Progress Professional Center', duration: 'Short', created: '18/09/2026', openings: 4, salary: '$600' },
+  { id: 9, product: 'Global Talent', title: 'Web Developer', organisation: 'Progress Professional Center', duration: 'Short', created: '18/09/2026', openings: 4, salary: '$600' },
+  { id: 10, product: 'Global Talent', title: 'Graphic Designer', organisation: 'Polytechnique Sousse', duration: 'Short', created: '19/03/2026', openings: 2, salary: '$500' },
+  { id: 11, product: 'Global Volunteer', title: 'Aquatica [4 week]', organisation: 'tahec', duration: 'Short', created: '31/10/2026', openings: 10, salary: 'Not specified' },
+  { id: 12, product: 'Global Volunteer', title: 'Fingerprint [4 weeks]', organisation: 'Centre Culturel SEE', duration: 'Short', created: '31/10/2026', openings: 4, salary: 'Not specified' },
+  { id: 13, product: 'Global Volunteer', title: 'Fingerprint [4 weeks]', organisation: 'Centre Culturel SEE', duration: 'Short', created: '31/10/2026', openings: 6, salary: 'Not specified' },
+  { id: 14, product: 'Global Volunteer', title: 'Scale Up! [4 weeks]', organisation: 'atpec', duration: 'Short', created: '31/10/2026', openings: 4, salary: 'Not specified' },
+  { id: 15, product: 'Global Volunteer', title: 'Fingerprint [4 weeks]', organisation: 'atpec', duration: 'Short', created: '31/10/2026', openings: 3, salary: 'Not specified' },
+  { id: 16, product: 'Global Volunteer', title: 'Fingerprint [4 weeks]', organisation: 'atpec', duration: 'Short', created: '31/10/2026', openings: 3, salary: 'Not specified' },
+];
